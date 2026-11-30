@@ -1,19 +1,19 @@
 {
-  "generated_utc": "2026-11-29T18:41:43Z",
+  "generated_utc": "2026-11-30T23:22:48Z",
   "totals": {
-    "records": 4630,
+    "records": 4648,
     "with_coordinates": 0,
-    "without_coordinates": 4630
+    "without_coordinates": 4648
   },
   "breakdowns": {
     "by_chain": [
       {
         "chain": "CVS",
-        "count": 616
+        "count": 621
       },
       {
         "chain": "Walgreens",
-        "count": 4014
+        "count": 4027
       }
     ],
     "by_month": [
@@ -27,11 +27,11 @@
       },
       {
         "month": "2021-11",
-        "count": 35
+        "count": 36
       },
       {
         "month": "2024-06",
-        "count": 49
+        "count": 50
       },
       {
         "month": "2024-10",
@@ -83,7 +83,7 @@
       },
       {
         "month": "2026-05",
-        "count": 220
+        "count": 221
       },
       {
         "month": "2026-06",
@@ -95,11 +95,11 @@
       },
       {
         "month": "2026-08",
-        "count": 2073
+        "count": 2076
       },
       {
         "month": "2026-09",
-        "count": 1388
+        "count": 1394
       },
       {
         "month": "2026-10",
@@ -107,7 +107,7 @@
       },
       {
         "month": "2026-11",
-        "count": 81
+        "count": 87
       }
     ],
     "by_state": [
@@ -125,7 +125,7 @@
       },
       {
         "state": "DC",
-        "count": 126
+        "count": 127
       },
       {
         "state": "TX",
@@ -145,7 +145,7 @@
       },
       {
         "state": "IA",
-        "count": 10
+        "count": 11
       },
       {
         "state": "MI",
@@ -175,7 +175,7 @@
     "by_source_domain": [
       {
         "source_domain": "www.bing.com",
-        "count": 4469
+        "count": 4486
       },
       {
         "source_domain": "www.fool.com",
@@ -707,6 +707,10 @@
       },
       {
         "source_domain": "abc7news.com",
+        "count": 1
+      },
+      {
+        "source_domain": "www.koco.com",
         "count": 1
       }
     ]
@@ -84048,6 +84052,330 @@
       "source_type": "bing_rss",
       "published_utc": "2026-11-24T02:03:00+00:00",
       "discovered_utc": "2026-11-29T18:41:36+00:00",
+      "confidence": 0.49,
+      "evidence_snippet": "What stores are open and closed on Thanksgiving?",
+      "query": "Walgreens pharmacy closed location"
+    },
+    {
+      "record_id": "b07fa51b96a69b47c4",
+      "chain": "CVS",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "What stores are open and closed on Thanksgiving? See hours",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e04fb1aa34e78b18f69c34d7b44f2&url=https%3a%2f%2fwww.lohud.com%2fstory%2fnews%2f2026%2f11%2f24%2fwhat-stores-are-open-closed-thanksgiving-see-hours%2f92938065007%2f&c=7619998051142787558&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-11-24T02:03:00+00:00",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
+      "confidence": 0.49,
+      "evidence_snippet": "What stores are open and closed on Thanksgiving?",
+      "query": "CVS store closure location"
+    },
+    {
+      "record_id": "72dc637785d77c434d",
+      "chain": "CVS",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "What stores are open and closed on Thanksgiving? See hours",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e0506e21d42b7bcc7b158f1bdadfc&url=https%3a%2f%2fwww.lohud.com%2fstory%2fnews%2f2026%2f11%2f24%2fwhat-stores-are-open-closed-thanksgiving-see-hours%2f92938065007%2f&c=7619998051142787558&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-11-24T02:03:00+00:00",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
+      "confidence": 0.49,
+      "evidence_snippet": "What stores are open and closed on Thanksgiving?",
+      "query": "CVS closing stores"
+    },
+    {
+      "record_id": "ba4793197784de4f9c",
+      "chain": "CVS",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "CVS to close 900 stores over three years",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e0506e21d42b7bcc7b158f1bdadfc&url=https%3a%2f%2fwww.reuters.com%2fvideo%2fwatch%2fidOVF44RP8R&c=11851298361949760047&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2021-11-18T09:40:00+00:00",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
+      "confidence": 0.37,
+      "evidence_snippet": "CVS to close 900 stores over three years Rubio assails international court in speech to conservative legal group Secretary of State Marco Rubio attacked the International Criminal Court in a speech to a conservative legal group on \u200cFriday, ...",
+      "query": "CVS closing stores"
+    },
+    {
+      "record_id": "1542e5bccab05e7ae1",
+      "chain": "CVS",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Mystery as iconic 'Ballerina Clown' CVS abruptly announces it will close down",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e0506e21d42b7bcc7b158f1bdadfc&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fsmallbusiness%2fmystery-as-iconic-ballerina-clown-cvs-abruptly-announces-it-will-close-down%2far-AA23G6v5&c=15973323402602016312&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-05-20T15:26:00+00:00",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
+      "confidence": 0.37,
+      "evidence_snippet": "Mystery as iconic 'Ballerina Clown' CVS abruptly announces it will close down A CVS pharmacy sitting directly beneath Venice Beach\u2019s towering, gender-bending \u201cBallerina Clown\u201d statue, is officially closing its doors this summer.",
+      "query": "CVS closing stores"
+    },
+    {
+      "record_id": "71e825b67e913ce006",
+      "chain": "CVS",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "What opened and closed on Thanksgiving in Oklahoma ?",
+      "article_url": "https://www.koco.com/article/thanksgiving-open-closed-black-friday-oklahoma-2026/74493058",
+      "source_domain": "www.koco.com",
+      "source_type": "gdelt",
+      "published_utc": "20261124T214500Z",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
+      "confidence": 0.49,
+      "evidence_snippet": "What opened and closed on Thanksgiving in Oklahoma ?",
+      "query": "CVS pharmacy closed location"
+    },
+    {
+      "record_id": "a0ccdc31d5980fd05f",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens' 1,200-store closure plan continues in 2026 (is yours one of them?)",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e0520fe7d4bb9a90800452063297e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fgeneral%2fwalgreens-1-200-store-closure-plan-continues-in-2026-is-yours-one-of-them%2far-AA2b3q8c&c=5548911967048248683&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-09-02T06:35:00+00:00",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
+      "confidence": 0.84,
+      "evidence_snippet": "Walgreens' 1,200-store closure plan continues in 2026 (is yours one of them?) If you've been worried that the Walgreens around the corner might disappear, we come bearing good news: the pharmacy giant is slowing its roll.",
+      "query": "Walgreens store closure location"
+    },
+    {
+      "record_id": "08b50800deb9b173e0",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "The full list of Walgreens stores closing in 2026",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e0520fe7d4bb9a90800452063297e&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2ffull-list-walgreens-stores-closing-103053075.html&c=7226659313382924104&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-09-25T03:30:00+00:00",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
+      "confidence": 0.49,
+      "evidence_snippet": "The company is closing far fewer stores than originally planned following its acquisition by private equity firm Sycamore Partners, with the drugstore chain now expecting to shutter fewer than 100 locations in 2026.",
+      "query": "Walgreens store closure location"
+    },
+    {
+      "record_id": "198e7e797ec6b9feee",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens just slashed its store closure list \u2014 here\u2019s what\u2019s actually closing near you in 2026",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e0520fe7d4bb9a90800452063297e&url=https%3a%2f%2fwww.al.com%2flife%2f2026%2f09%2fwalgreens-just-slashed-its-store-closure-list-heres-whats-actually-closing-near-you-in-2026.html&c=6443479502760810163&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-09-19T21:30:00+00:00",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
+      "confidence": 0.37,
+      "evidence_snippet": "Walgreens just slashed its store closure list \u2014 here\u2019s what\u2019s actually closing near you in 2026 Here\u2019s something Walgreens wasn\u2019t expecting.",
+      "query": "Walgreens store closure location"
+    },
+    {
+      "record_id": "163f685ab98857abdf",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens once planned to close 1,200 stores \u2014 now the number is under 100. Here\u2019s the new list",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e0520fe7d4bb9a90800452063297e&url=https%3a%2f%2fwww.nj.com%2fbusiness%2f2026%2f09%2fwalgreens-once-planned-to-close-1200-stores-now-the-number-is-under-100-heres-the-new-list.html&c=13288850858153094083&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-09-08T22:00:00+00:00",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
+      "confidence": 0.37,
+      "evidence_snippet": "Walgreens once planned to close 1,200 stores \u2014 now the number is under 100.",
+      "query": "Walgreens store closure location"
+    },
+    {
+      "record_id": "6dd673cf3332a02104",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "What stores are open and closed on Thanksgiving? See hours",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e0520fe7d4bb9a90800452063297e&url=https%3a%2f%2fwww.lohud.com%2fstory%2fnews%2f2026%2f11%2f24%2fwhat-stores-are-open-closed-thanksgiving-see-hours%2f92938065007%2f&c=7619998051142787558&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-11-24T02:03:00+00:00",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
+      "confidence": 0.49,
+      "evidence_snippet": "What stores are open and closed on Thanksgiving?",
+      "query": "Walgreens store closure location"
+    },
+    {
+      "record_id": "8f0ec7181035f2b09e",
+      "chain": "Walgreens",
+      "location_text": "Washington, DC",
+      "city": "Washington",
+      "state": "DC",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens closing stores: Which DC, MD and VA locations are affected?",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e052bd16849f9a71e6bd31d67d010&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2fwalgreens-closing-stores-dc-md-154414142.html%3ffr%3dsycsrp_catchall&c=14264106192575585626&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-08-04T08:45:00+00:00",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
+      "confidence": 1.0,
+      "evidence_snippet": "While Walgreens has not released a complete list of store closings, reports indicate at least 15 stores have either already closed or are scheduled to close across at least a dozen states.",
+      "query": "Walgreens closing stores"
+    },
+    {
+      "record_id": "a1b5a92dd656bc9efb",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "The full list of Walgreens stores closing in 2026",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e052bd16849f9a71e6bd31d67d010&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2ffull-list-walgreens-stores-closing-103053253.html&c=8464566483582882270&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-09-25T03:30:00+00:00",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
+      "confidence": 0.49,
+      "evidence_snippet": "The company is closing far fewer stores than originally planned following its acquisition by private equity firm Sycamore Partners, with the drugstore chain now expecting to shutter fewer than 100 locations in 2026.",
+      "query": "Walgreens closing stores"
+    },
+    {
+      "record_id": "c2866c652fa583b8c9",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens closing dozens of pharmacies in 2026: Here's where, why",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e052bd16849f9a71e6bd31d67d010&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fwalgreens-closing-dozens-of-pharmacies-in-2026-here-s-where-why%2far-AA29sYVZ&c=14387057497809386672&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-08-05T07:50:00+00:00",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
+      "confidence": 0.37,
+      "evidence_snippet": "Walgreens closing dozens of pharmacies in 2026: Here's where, why Walgreens is planning to close dozens of stores in 2026 as the pharmacy chain reshapes its nationwide footprint, according to reports.",
+      "query": "Walgreens closing stores"
+    },
+    {
+      "record_id": "2a95804ab603713b8b",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens closing numerous stores amid 'challenging' retail environment",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e052bd16849f9a71e6bd31d67d010&url=https%3a%2f%2fwww.newschannel5.com%2fbusiness%2fcompany-news%2fwalgreens-closing-numerous-stores-amid-challenging-retail-environment&c=7900944007514650833&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2024-06-27T05:43:00+00:00",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
+      "confidence": 0.49,
+      "evidence_snippet": "Walgreens, one of America's largest pharmacy chains, announced early Thursday plans to close numerous stores across the U.S.",
+      "query": "Walgreens closing stores"
+    },
+    {
+      "record_id": "3a2f1b8284728b2da2",
+      "chain": "Walgreens",
+      "location_text": "Fort Dodge, IA",
+      "city": "Fort Dodge",
+      "state": "IA",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens is closing",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e052bd16849f9a71e6bd31d67d010&url=https%3a%2f%2fwww.messengernews.net%2fnews%2flocal-news%2f2026%2f11%2fwalgreens-is-closing%2f&c=5462455626897225367&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-11-17T16:00:00+00:00",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
+      "confidence": 0.91,
+      "evidence_snippet": "Walgreens is closing The Walgreens store in Fort Dodge will close Dec.",
+      "query": "Walgreens closing stores"
+    },
+    {
+      "record_id": "5dfc5b7a2810442137",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens just slashed its store closure list \u2014 here\u2019s what\u2019s actually closing near you in 2026",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e052bd16849f9a71e6bd31d67d010&url=https%3a%2f%2fwww.silive.com%2fbusiness%2f2026%2f09%2fwalgreens-just-slashed-its-store-closure-list-heres-whats-actually-closing-near-you-in-2026.html&c=3550084824265237635&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-09-19T22:30:00+00:00",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
+      "confidence": 0.37,
+      "evidence_snippet": "Walgreens just slashed its store closure list \u2014 here\u2019s what\u2019s actually closing near you in 2026 Here\u2019s something Walgreens wasn\u2019t expecting.",
+      "query": "Walgreens closing stores"
+    },
+    {
+      "record_id": "e7aaae00a53d194b60",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens Store Closures 2026: List of Pharmacy Locations Shutting Down Across the US",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e05355326461b9f9297207050a2d9&url=https%3a%2f%2fwww.ibtimes.co.uk%2fwalgreens-store-closures-2026-strategic-shift-1812273&c=17103580441472623021&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-08-03T23:43:00+00:00",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
+      "confidence": 0.9,
+      "evidence_snippet": "Walgreens Store Closures 2026: List of Pharmacy Locations Shutting Down Across the US Walgreens is closing fewer than 100 stores in 2026.",
+      "query": "Walgreens pharmacy closed location"
+    },
+    {
+      "record_id": "c32b3e2b574d6903e3",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "What stores are open and closed on Thanksgiving? See hours",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e05355326461b9f9297207050a2d9&url=https%3a%2f%2fwww.lohud.com%2fstory%2fnews%2f2026%2f11%2f24%2fwhat-stores-are-open-closed-thanksgiving-see-hours%2f92938065007%2f&c=7619998051142787558&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-11-24T02:03:00+00:00",
+      "discovered_utc": "2026-11-30T23:22:30+00:00",
       "confidence": 0.49,
       "evidence_snippet": "What stores are open and closed on Thanksgiving?",
       "query": "Walgreens pharmacy closed location"
