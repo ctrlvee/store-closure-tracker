@@ -1,19 +1,19 @@
 {
-  "generated_utc": "2026-12-26T16:19:03Z",
+  "generated_utc": "2026-12-27T16:58:24Z",
   "totals": {
-    "records": 5134,
+    "records": 5150,
     "with_coordinates": 0,
-    "without_coordinates": 5134
+    "without_coordinates": 5150
   },
   "breakdowns": {
     "by_chain": [
       {
         "chain": "CVS",
-        "count": 703
+        "count": 704
       },
       {
         "chain": "Walgreens",
-        "count": 4431
+        "count": 4446
       }
     ],
     "by_month": [
@@ -35,7 +35,7 @@
       },
       {
         "month": "2024-06",
-        "count": 73
+        "count": 74
       },
       {
         "month": "2024-10",
@@ -75,7 +75,7 @@
       },
       {
         "month": "2026-02",
-        "count": 124
+        "count": 125
       },
       {
         "month": "2026-03",
@@ -99,11 +99,11 @@
       },
       {
         "month": "2026-08",
-        "count": 2257
+        "count": 2261
       },
       {
         "month": "2026-09",
-        "count": 1474
+        "count": 1475
       },
       {
         "month": "2026-10",
@@ -111,11 +111,11 @@
       },
       {
         "month": "2026-11",
-        "count": 125
+        "count": 127
       },
       {
         "month": "2026-12",
-        "count": 82
+        "count": 89
       }
     ],
     "by_state": [
@@ -133,7 +133,7 @@
       },
       {
         "state": "DC",
-        "count": 158
+        "count": 159
       },
       {
         "state": "NY",
@@ -183,7 +183,7 @@
     "by_source_domain": [
       {
         "source_domain": "www.bing.com",
-        "count": 4969
+        "count": 4984
       },
       {
         "source_domain": "www.fool.com",
@@ -727,6 +727,10 @@
       },
       {
         "source_domain": "www.kfvs12.com",
+        "count": 1
+      },
+      {
+        "source_domain": "www.1055thedove.com",
         "count": 1
       }
     ]
@@ -93140,6 +93144,294 @@
       "source_type": "bing_rss",
       "published_utc": "2026-12-11T14:38:00+00:00",
       "discovered_utc": "2026-12-26T16:18:49+00:00",
+      "confidence": 0.26,
+      "evidence_snippet": "Why is my Walgreens pharmacy closed?",
+      "query": "Walgreens pharmacy closed location"
+    },
+    {
+      "record_id": "bc5d06d20380bfd16e",
+      "chain": "CVS",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "What stores are open on Thanksgiving 2026? Walmart, Target and more",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b314343bce8496289cc602ccb7ea928&url=https%3a%2f%2fwww.usatoday.com%2fstory%2fnews%2f2026%2f11%2f23%2fthanksgiving-2026-stores-open-closed-walmart-target-new-york%2f92923055007%2f&c=13182127814771054485&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-11-23T05:32:00+00:00",
+      "discovered_utc": "2026-12-27T16:57:37+00:00",
+      "confidence": 0.49,
+      "evidence_snippet": "Walmart, Target and more Many major retailers will close their stores Thursday, Nov.",
+      "query": "CVS store closure location"
+    },
+    {
+      "record_id": "997fbe78e17e059fc5",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens 2026 Store Locations Closing: List of Shuttered Stores",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3143696f9f41c7a853aadc98f6c37d&url=https%3a%2f%2fhollywoodlife.com%2ffeature%2fwalgreens-2026-store-locations-closing-5553876%2f&c=17081128578431119152&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-08-04T05:41:00+00:00",
+      "discovered_utc": "2026-12-27T16:57:37+00:00",
+      "confidence": 0.6,
+      "evidence_snippet": "Walgreens 2026 Store Locations Closing: List of Shuttered Stores Walgreens is closing stores again in 2026, and if you have been wondering whether your local pharmacy made the list, you are not alone.",
+      "query": "Walgreens store closure location"
+    },
+    {
+      "record_id": "482667d7d29d48c0d0",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens widens job cuts amid store closures",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3143696f9f41c7a853aadc98f6c37d&url=https%3a%2f%2fwww.thestreet.com%2femployment%2fwalgreens-widens-job-cuts-amid-store-closures&c=10695576382643964753&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-02-23T08:47:00+00:00",
+      "discovered_utc": "2026-12-27T16:57:37+00:00",
+      "confidence": 0.61,
+      "evidence_snippet": "Walgreens widens job cuts amid store closures Amazon closed all of its Amazon Go and Amazon Fresh stores in late January to focus on expanding Whole Foods.",
+      "query": "Walgreens store closure location"
+    },
+    {
+      "record_id": "9bfd6d2afdc0a67672",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "The full list of Walgreens stores closing in 2026",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3143696f9f41c7a853aadc98f6c37d&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2ffull-list-walgreens-stores-closing-103053253.html&c=8464566483582882270&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-09-25T03:30:00+00:00",
+      "discovered_utc": "2026-12-27T16:57:37+00:00",
+      "confidence": 0.49,
+      "evidence_snippet": "The company is closing far fewer stores than originally planned following its acquisition by private equity firm Sycamore Partners, with the drugstore chain now expecting to shutter fewer than 100 locations in 2026.",
+      "query": "Walgreens store closure location"
+    },
+    {
+      "record_id": "d44ac1c4ceecea4c9b",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens closing stores: Which DC, MD and VA locations are affected?",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3143696f9f41c7a853aadc98f6c37d&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fwalgreens-closing-stores-which-dc-md-and-va-locations-are-affected%2far-AA29o8x1&c=9962982826164756942&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-08-04T08:45:00+00:00",
+      "discovered_utc": "2026-12-27T16:57:37+00:00",
+      "confidence": 0.25,
+      "evidence_snippet": "Walgreens closing stores: Which DC, MD and VA locations are affected? Walgreens is closing stores in 2026 as part of a nationwide effort to shrink its footprint, and stores in Virginia and the Washington D.C. metro area are reported to be affected. While Walgr",
+      "query": "Walgreens store closure location"
+    },
+    {
+      "record_id": "05de5d30e981f0281f",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "What Stores Are Open on Christmas Day 2026? Walgreens, CVS Open as Banks, Post Offices and Big Retailers Close",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3143696f9f41c7a853aadc98f6c37d&url=https%3a%2f%2fwww.ibtimes.com.au%2fwhats-open-closed-us-christmas-day-1881829&c=5262360491828436108&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-12-25T11:49:00+00:00",
+      "discovered_utc": "2026-12-27T16:57:37+00:00",
+      "confidence": 0.61,
+      "evidence_snippet": "Walgreens, CVS Open as Banks, Post Offices and Big Retailers Close Most US retailers, banks, post offices and supermarkets are closed on Christmas Day, but selected pharmacies, convenience stores, restaurants and travel stops remain open with location-specific",
+      "query": "Walgreens store closure location"
+    },
+    {
+      "record_id": "845bc7eca5b0c8af5a",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Why is my Walgreens pharmacy closed? Customers frustrated by long, unexpected closures at stores.",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3143696f9f41c7a853aadc98f6c37d&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fwhy-is-my-walgreens-pharmacy-closed-customers-frustrated-by-long-unexpected-closures-at-stores%2far-AA2iNOvC&c=10489655539003900769&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-12-11T14:38:00+00:00",
+      "discovered_utc": "2026-12-27T16:57:37+00:00",
+      "confidence": 0.26,
+      "evidence_snippet": "Why is my Walgreens pharmacy closed?",
+      "query": "Walgreens store closure location"
+    },
+    {
+      "record_id": "365ac4ef125c3609dd",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens 2026 Store Locations Closing: List of Shuttered Stores",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b314376e3c34db4819053e562219318&url=https%3a%2f%2fhollywoodlife.com%2ffeature%2fwalgreens-2026-store-locations-closing-5553876%2f&c=17081128578431119152&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-08-04T05:41:00+00:00",
+      "discovered_utc": "2026-12-27T16:57:37+00:00",
+      "confidence": 0.6,
+      "evidence_snippet": "Walgreens 2026 Store Locations Closing: List of Shuttered Stores Walgreens is closing stores again in 2026, and if you have been wondering whether your local pharmacy made the list, you are not alone.",
+      "query": "Walgreens closing stores"
+    },
+    {
+      "record_id": "3070178bf1d6b396e3",
+      "chain": "Walgreens",
+      "location_text": "Washington, DC",
+      "city": "Washington",
+      "state": "DC",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens closing stores: Which DC, MD and VA locations are affected?",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b314376e3c34db4819053e562219318&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2fwalgreens-closing-stores-dc-md-154414142.html%3ffr%3dsycsrp_catchall&c=14264106192575585626&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-08-04T08:45:00+00:00",
+      "discovered_utc": "2026-12-27T16:57:37+00:00",
+      "confidence": 1.0,
+      "evidence_snippet": "While Walgreens has not released a complete list of store closings, reports indicate at least 15 stores have either already closed or are scheduled to close across at least a dozen states.",
+      "query": "Walgreens closing stores"
+    },
+    {
+      "record_id": "a725c5b0c0421245ee",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens closing numerous stores amid 'challenging' retail environment",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b314376e3c34db4819053e562219318&url=https%3a%2f%2fwww.newschannel5.com%2fbusiness%2fcompany-news%2fwalgreens-closing-numerous-stores-amid-challenging-retail-environment&c=7900944007514650833&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2024-06-27T05:43:00+00:00",
+      "discovered_utc": "2026-12-27T16:57:37+00:00",
+      "confidence": 0.49,
+      "evidence_snippet": "Walgreens, one of America's largest pharmacy chains, announced early Thursday plans to close numerous stores across the U.S.",
+      "query": "Walgreens closing stores"
+    },
+    {
+      "record_id": "1dbb2518bb7f287b61",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Why is my Walgreens pharmacy closed? Customers frustrated by long, unexpected closures at stores.",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b314376e3c34db4819053e562219318&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fwhy-is-my-walgreens-pharmacy-closed-customers-frustrated-by-long-unexpected-closures-at-stores%2far-AA2iNOvC&c=10489655539003900769&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-12-11T14:38:00+00:00",
+      "discovered_utc": "2026-12-27T16:57:37+00:00",
+      "confidence": 0.26,
+      "evidence_snippet": "Why is my Walgreens pharmacy closed?",
+      "query": "Walgreens closing stores"
+    },
+    {
+      "record_id": "526baa2e53c524c46e",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "What open on Christmas Eve and Christmas ??? \u2013 WDUV 105 . 5 The Dove",
+      "article_url": "https://www.1055thedove.com/entertainment/whats-open-christmas-eve-christmas/BNUETRL6ZFH4BNNWS2D5C66PPQ/",
+      "source_domain": "www.1055thedove.com",
+      "source_type": "gdelt",
+      "published_utc": "20261223T211500Z",
+      "discovered_utc": "2026-12-27T16:57:37+00:00",
+      "confidence": 0.49,
+      "evidence_snippet": "5 The Dove https://cmg-cmg-rd-20105-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FJPBNYSWU2NG5TF3T5LBK5O7FLY.jpg?auth=b85aefdd029d10ba2725c6c32299f72c6bd174ea506e16a94eb05940e93ccd4f&smart=true Publix",
+      "query": "Walgreens pharmacy closed location"
+    },
+    {
+      "record_id": "00206c5f35ca5ec1f6",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Are pharmacies open on Christmas Day 2026? CVS and Walgreens holiday hours for Dec. 25",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31438152c44202a15cea1b6b35a55d&url=https%3a%2f%2fen.as.com%2flatest_news%2fare-pharmacies-open-on-christmas-day-2026-cvs-and-walgreens-holiday-hours-for-dec-25-f202612-n%2f&c=5701355244604021953&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-12-25T03:01:00+00:00",
+      "discovered_utc": "2026-12-27T16:57:37+00:00",
+      "confidence": 0.26,
+      "evidence_snippet": "Here\u2019s what you need to know regarding pharmacy closures over the festive period.",
+      "query": "Walgreens pharmacy closed location"
+    },
+    {
+      "record_id": "49da8604e3eb0f5332",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "What Stores Are Open on Christmas Day 2026? Walgreens, CVS Open as Banks, Post Offices and Big Retailers Close",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31438152c44202a15cea1b6b35a55d&url=https%3a%2f%2fwww.ibtimes.com.au%2fwhats-open-closed-us-christmas-day-1881829&c=5262360491828436108&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-12-25T11:49:00+00:00",
+      "discovered_utc": "2026-12-27T16:57:37+00:00",
+      "confidence": 0.61,
+      "evidence_snippet": "Walgreens, CVS Open as Banks, Post Offices and Big Retailers Close Most US retailers, banks, post offices and supermarkets are closed on Christmas Day, but selected pharmacies, convenience stores, restaurants and travel stops remain open with location-specific",
+      "query": "Walgreens pharmacy closed location"
+    },
+    {
+      "record_id": "5fd10474b949da1229",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens reverses 3-year Thanksgiving tradition",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31438152c44202a15cea1b6b35a55d&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2fwalgreens-reverses-3-thanksgiving-tradition-171700147.html&c=15454510723423494421&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-11-22T09:17:00+00:00",
+      "discovered_utc": "2026-12-27T16:57:37+00:00",
+      "confidence": 0.61,
+      "evidence_snippet": "But for the past three years, one of the nation's largest pharmacy chains has largely kept its doors closed for the holiday.",
+      "query": "Walgreens pharmacy closed location"
+    },
+    {
+      "record_id": "7df48b270b7488e13a",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Why is my Walgreens pharmacy closed? Customers frustrated by long, unexpected closures at stores.",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31438152c44202a15cea1b6b35a55d&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fwhy-is-my-walgreens-pharmacy-closed-customers-frustrated-by-long-unexpected-closures-at-stores%2far-AA2iNOvC&c=10489655539003900769&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-12-11T14:38:00+00:00",
+      "discovered_utc": "2026-12-27T16:57:37+00:00",
       "confidence": 0.26,
       "evidence_snippet": "Why is my Walgreens pharmacy closed?",
       "query": "Walgreens pharmacy closed location"
