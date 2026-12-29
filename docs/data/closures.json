@@ -1,19 +1,19 @@
 {
-  "generated_utc": "2026-12-28T20:48:48Z",
+  "generated_utc": "2026-12-29T17:57:39Z",
   "totals": {
-    "records": 5168,
+    "records": 5186,
     "with_coordinates": 0,
-    "without_coordinates": 5168
+    "without_coordinates": 5186
   },
   "breakdowns": {
     "by_chain": [
       {
         "chain": "CVS",
-        "count": 707
+        "count": 711
       },
       {
         "chain": "Walgreens",
-        "count": 4461
+        "count": 4475
       }
     ],
     "by_month": [
@@ -34,8 +34,12 @@
         "count": 38
       },
       {
+        "month": "2023-01",
+        "count": 1
+      },
+      {
         "month": "2024-06",
-        "count": 75
+        "count": 76
       },
       {
         "month": "2024-10",
@@ -99,11 +103,11 @@
       },
       {
         "month": "2026-08",
-        "count": 2266
+        "count": 2274
       },
       {
         "month": "2026-09",
-        "count": 1477
+        "count": 1479
       },
       {
         "month": "2026-10",
@@ -115,7 +119,7 @@
       },
       {
         "month": "2026-12",
-        "count": 97
+        "count": 103
       }
     ],
     "by_state": [
@@ -183,7 +187,7 @@
     "by_source_domain": [
       {
         "source_domain": "www.bing.com",
-        "count": 5002
+        "count": 5019
       },
       {
         "source_domain": "www.fool.com",
@@ -191,6 +195,10 @@
       },
       {
         "source_domain": "981thehawk.com",
+        "count": 3
+      },
+      {
+        "source_domain": "www.ibtimes.com.au",
         "count": 3
       },
       {
@@ -231,10 +239,6 @@
       },
       {
         "source_domain": "mix93.fm",
-        "count": 2
-      },
-      {
-        "source_domain": "www.ibtimes.com.au",
         "count": 2
       },
       {
@@ -93758,6 +93762,330 @@
       "discovered_utc": "2026-12-28T20:48:38+00:00",
       "confidence": 0.26,
       "evidence_snippet": "Why is my Walgreens pharmacy closed?",
+      "query": "Walgreens pharmacy closed location"
+    },
+    {
+      "record_id": "28cb994d2d1e5b8d7d",
+      "chain": "CVS",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Costco , Aldi and Sam Club Closed for New Year Day 2027 : Full List of Stores Open and Shut on Jan . 1",
+      "article_url": "https://www.ibtimes.com.au/costco-aldi-sams-club-closed-new-years-day-2027-1882152",
+      "source_domain": "www.ibtimes.com.au",
+      "source_type": "gdelt",
+      "published_utc": "20261228T180000Z",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.9,
+      "evidence_snippet": "Costco , Aldi and Sam Club Closed for New Year Day 2027 : Full List of Stores Open and Shut on Jan .",
+      "query": "CVS store closure location"
+    },
+    {
+      "record_id": "56f1aa2e06bd525ac0",
+      "chain": "CVS",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Christmas Eve 2026 store hours: What time do stores close? Walmart, Target, Macy\u2019s, Lowe\u2019s, CVS, more",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f433f7f6417f96eb558a59eb41ad&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fchristmas-eve-2026-store-hours-what-time-do-stores-close-walmart-target-macy-s-lowe-s-cvs-more%2far-AA2jZ4PE&c=10303959390631629527&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-12-20T04:03:33+00:00",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.37,
+      "evidence_snippet": "Christmas Eve 2026 store hours: What time do stores close?",
+      "query": "CVS store closure location"
+    },
+    {
+      "record_id": "386eeda4698e8ac2ef",
+      "chain": "CVS",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Are pharmacies open on Christmas Day 2026? CVS and Walgreens holiday hours for Dec. 25",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f4507420435198ac8b8c24989d94&url=https%3a%2f%2fen.as.com%2flatest_news%2fare-pharmacies-open-on-christmas-day-2026-cvs-and-walgreens-holiday-hours-for-dec-25-f202612-n%2f&c=5701355244604021953&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-12-25T03:01:00+00:00",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.26,
+      "evidence_snippet": "Here\u2019s what you need to know regarding pharmacy closures over the festive period.",
+      "query": "CVS pharmacy closed location"
+    },
+    {
+      "record_id": "8995ab33245cf4ca3b",
+      "chain": "CVS",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "CVS and Walmart cut pharmacy hours, close some locations earlier, citing pharmacist shortage",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f4507420435198ac8b8c24989d94&url=https%3a%2f%2fabc13.com%2fpost%2fcvs-walmart-pharmacist-shortage-pharmacy-cutting-hours%2f12743608%2f%3fuserab%3dabcn_article_nfy_v2-691*v2_model_enabled-3729%252Cotv_web_content_rec-539*variant_c_trending-2268%252Cotv_web_topic-580*variant_b_topic_redesign-2509%252Cfollow_abcnews_otv_on_google-654*variant_b_share_drop_down-3495%252Cabcn_verts_postmvp_ux-672*variant_a_control-3589%252Cotv_search_page_design_unification-546*variant_b_search_redesign-2300%252Cotv_web_content_rec_v2-703*control-3787%252Cotv_web_live-581*variant_b_live_redesign-2511%252Cfollow_otv_on_google-683*variant_a_control-3659%252Cotvlink_abcnnav-576*variant_c_localnews-3316%252Cabcn_verts_duration_badge-748*variant_a_control-4000&c=2922889522459425840&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2023-01-27T19:44:00+00:00",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.37,
+      "evidence_snippet": "CVS and Walmart cut pharmacy hours, close some locations earlier, citing pharmacist shortage In March, both retailers will either cut or shift the hours that their pharmacies operate in response to staffing shortages.",
+      "query": "CVS pharmacy closed location"
+    },
+    {
+      "record_id": "4f5bbec968f4abbaa8",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens 2026 Store Locations Closing: List of Shuttered Stores",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f45fc2144ffcbfa000007bb0cacd&url=https%3a%2f%2fhollywoodlife.com%2ffeature%2fwalgreens-2026-store-locations-closing-5553876%2f&c=17081128578431119152&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-08-04T05:41:00+00:00",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.6,
+      "evidence_snippet": "Walgreens 2026 Store Locations Closing: List of Shuttered Stores Walgreens is closing stores again in 2026, and if you have been wondering whether your local pharmacy made the list, you are not alone.",
+      "query": "Walgreens store closure location"
+    },
+    {
+      "record_id": "bf65b4297a1888274c",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "The full list of Walgreens stores closing in 2026",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f45fc2144ffcbfa000007bb0cacd&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2ffull-list-walgreens-stores-closing-103053253.html&c=8464566483582882270&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-09-25T03:30:00+00:00",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.49,
+      "evidence_snippet": "The company is closing far fewer stores than originally planned following its acquisition by private equity firm Sycamore Partners, with the drugstore chain now expecting to shutter fewer than 100 locations in 2026.",
+      "query": "Walgreens store closure location"
+    },
+    {
+      "record_id": "f3d4d094d21dce1388",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens closing stores: Which DC, MD and VA locations are affected?",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f45fc2144ffcbfa000007bb0cacd&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fwalgreens-closing-stores-which-dc-md-and-va-locations-are-affected%2far-AA29o8x1&c=9962982826164756942&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-08-04T08:45:00+00:00",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.25,
+      "evidence_snippet": "Walgreens closing stores: Which DC, MD and VA locations are affected? Walgreens is closing stores in 2026 as part of a nationwide effort to shrink its footprint, and stores in Virginia and the Washington D.C. metro area are reported to be affected. While Walgr",
+      "query": "Walgreens store closure location"
+    },
+    {
+      "record_id": "80527c7617343743cf",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Why is my Walgreens pharmacy closed? Customers frustrated by long, unexpected closures at stores.",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f45fc2144ffcbfa000007bb0cacd&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fwhy-is-my-walgreens-pharmacy-closed-customers-frustrated-by-long-unexpected-closures-at-stores%2far-AA2iNOvC&c=10489655539003900769&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-12-11T14:38:00+00:00",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.26,
+      "evidence_snippet": "Why is my Walgreens pharmacy closed?",
+      "query": "Walgreens store closure location"
+    },
+    {
+      "record_id": "cfe043dc28fba3efe3",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens is closing stores. How many in Missouri have closed?",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f45fc2144ffcbfa000007bb0cacd&url=https%3a%2f%2fwww.usatoday.com%2fstory%2fnews%2fstate%2fmissouri%2fst-louis%2f2026%2f08%2f04%2fwalgreens-2026-store-locations-closing%2f91163090007%2f&c=17386051533054581905&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-08-04T10:09:00+00:00",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.9,
+      "evidence_snippet": "How many in Missouri have closed?",
+      "query": "Walgreens store closure location"
+    },
+    {
+      "record_id": "b9ccdc8d2d6da47803",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens 2026 Store Locations Closing: List of Shuttered Stores",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f46c78b84be496a402dbbeb8c1f0&url=https%3a%2f%2fhollywoodlife.com%2ffeature%2fwalgreens-2026-store-locations-closing-5553876%2f&c=17081128578431119152&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-08-04T05:41:00+00:00",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.6,
+      "evidence_snippet": "Walgreens 2026 Store Locations Closing: List of Shuttered Stores Walgreens is closing stores again in 2026, and if you have been wondering whether your local pharmacy made the list, you are not alone.",
+      "query": "Walgreens closing stores"
+    },
+    {
+      "record_id": "2bc5e0fca9c4ced6e3",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "The full list of Walgreens stores closing in 2026",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f46c78b84be496a402dbbeb8c1f0&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2ffull-list-walgreens-stores-closing-103053253.html&c=8464566483582882270&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-09-25T03:30:00+00:00",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.49,
+      "evidence_snippet": "The company is closing far fewer stores than originally planned following its acquisition by private equity firm Sycamore Partners, with the drugstore chain now expecting to shutter fewer than 100 locations in 2026.",
+      "query": "Walgreens closing stores"
+    },
+    {
+      "record_id": "5fb9ea09af2b7b7b17",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens closing numerous stores amid 'challenging' retail environment",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f46c78b84be496a402dbbeb8c1f0&url=https%3a%2f%2fwww.newschannel5.com%2fbusiness%2fcompany-news%2fwalgreens-closing-numerous-stores-amid-challenging-retail-environment&c=7900944007514650833&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2024-06-27T05:43:00+00:00",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.49,
+      "evidence_snippet": "Walgreens, one of America's largest pharmacy chains, announced early Thursday plans to close numerous stores across the U.S.",
+      "query": "Walgreens closing stores"
+    },
+    {
+      "record_id": "ac53df8e7a8427f18c",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens closing dozens of pharmacies in 2026: Here's where, why",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f46c78b84be496a402dbbeb8c1f0&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fwalgreens-closing-dozens-of-pharmacies-in-2026-here-s-where-why%2far-AA29sYVZ&c=14387057497809386672&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-08-05T07:50:00+00:00",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.37,
+      "evidence_snippet": "Walgreens closing dozens of pharmacies in 2026: Here's where, why Walgreens is planning to close dozens of stores in 2026 as the pharmacy chain reshapes its nationwide footprint, according to reports.",
+      "query": "Walgreens closing stores"
+    },
+    {
+      "record_id": "5ec431a1ee8e0debc7",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens closing stores: Which DC, MD and VA locations are affected?",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f46c78b84be496a402dbbeb8c1f0&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fwalgreens-closing-stores-which-dc-md-and-va-locations-are-affected%2far-AA29o8x1&c=9962982826164756942&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-08-04T08:45:00+00:00",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.25,
+      "evidence_snippet": "Walgreens closing stores: Which DC, MD and VA locations are affected? Walgreens is closing stores in 2026 as part of a nationwide effort to shrink its footprint, and stores in Virginia and the Washington D.C. metro area are reported to be affected. While Walgr",
+      "query": "Walgreens closing stores"
+    },
+    {
+      "record_id": "8d769e4bbc4a33f672",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens is closing stores. How many in Missouri have closed?",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f46c78b84be496a402dbbeb8c1f0&url=https%3a%2f%2fwww.usatoday.com%2fstory%2fnews%2fstate%2fmissouri%2fst-louis%2f2026%2f08%2f04%2fwalgreens-2026-store-locations-closing%2f91163090007%2f&c=17386051533054581905&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-08-04T10:09:00+00:00",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.9,
+      "evidence_snippet": "How many in Missouri have closed?",
+      "query": "Walgreens closing stores"
+    },
+    {
+      "record_id": "d2dcd56f15d4f9ae88",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Why is my Walgreens pharmacy closed? Customers frustrated by long, unexpected closures at stores.",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f46c78b84be496a402dbbeb8c1f0&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fwhy-is-my-walgreens-pharmacy-closed-customers-frustrated-by-long-unexpected-closures-at-stores%2far-AA2iNOvC&c=10489655539003900769&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-12-11T14:38:00+00:00",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.26,
+      "evidence_snippet": "Why is my Walgreens pharmacy closed?",
+      "query": "Walgreens closing stores"
+    },
+    {
+      "record_id": "42a173f4ab357e4830",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Why is my Walgreens pharmacy closed? Customers frustrated by long, unexpected closures at stores.",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f479d2294e0499452fd3ef24c20c&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fwhy-is-my-walgreens-pharmacy-closed-customers-frustrated-by-long-unexpected-closures-at-stores%2far-AA2iNOvC&c=10489655539003900769&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-12-11T14:38:00+00:00",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.26,
+      "evidence_snippet": "Why is my Walgreens pharmacy closed?",
+      "query": "Walgreens pharmacy closed location"
+    },
+    {
+      "record_id": "234241762adaf030c2",
+      "chain": "Walgreens",
+      "location_text": "",
+      "city": "",
+      "state": "",
+      "latitude": null,
+      "longitude": null,
+      "article_title": "Walgreens 2026 Store Locations Closing: List of Shuttered Stores",
+      "article_url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f479d2294e0499452fd3ef24c20c&url=https%3a%2f%2fhollywoodlife.com%2ffeature%2fwalgreens-2026-store-locations-closing-5553876%2f&c=17081128578431119152&mkt=en-us",
+      "source_domain": "www.bing.com",
+      "source_type": "bing_rss",
+      "published_utc": "2026-08-04T05:41:00+00:00",
+      "discovered_utc": "2026-12-29T17:57:13+00:00",
+      "confidence": 0.6,
+      "evidence_snippet": "Walgreens 2026 Store Locations Closing: List of Shuttered Stores Walgreens is closing stores again in 2026, and if you have been wondering whether your local pharmacy made the list, you are not alone.",
       "query": "Walgreens pharmacy closed location"
     }
   ]
